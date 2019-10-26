@@ -1,3 +1,5 @@
+[Inspired by [mne-bids](https://github.com/mne-tools/mne-bids/wiki/How-to-make-a-release)]
+
 # Before making a release:
 
 - Make sure all milestones are achieved or migrated to the next version
