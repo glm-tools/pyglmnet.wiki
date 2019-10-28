@@ -33,7 +33,8 @@ contributor names for this release
 
 # Prepare stable docs:
 - from master, branch off a `maint/0.2` branch (or whatever the version-to-be-released is)
-- push the `maint/0.2` branch to upstream ... the docs should be built automatically by circle CI and pushes to the gh-pages branch
+- push the `maint/0.2` branch to upstream 
+- Build the docs by running the command `$ make install` in the `doc/` folder of the `maint/0.2` branch or the `master` (they should both point to the same commit at this point)
 
 # Push to pypi (needs admin access):
 - run `twine upload dist/*` to upload to pypi
