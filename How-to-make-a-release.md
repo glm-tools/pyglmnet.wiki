@@ -14,7 +14,6 @@
 contributor names for this release
     - manually add authors who have done a lot of work (reviewing, advising, ...) but don't show up in the shortlog because they did not submit PRs
     - Then order the names alphabetically and add to the last section of the version-to-be-released's changelog
-- remove the line related to logo on twine because it does not render properly on pypi
 - merge the PR into master using SQUASH and merge ... the release PR should be a single commit
 
 # Test the software:
@@ -46,4 +45,3 @@ contributor names for this release
 - close milestone on GitHub
 - add `.dev0` to the version in `__init__.py`
 - add a `current` section to the changelog `whats_new.rst`
-- bring back the line related to logo in readme.rst
